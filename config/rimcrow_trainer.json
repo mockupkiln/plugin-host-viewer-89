@@ -1,0 +1,7 @@
+{
+  "package": "rimcrow-trainer",
+  "target": "RimCrow",
+  "version": "v3.1.4",
+  "arch": "x86_64",
+  "salt": "dce89c"
+}
